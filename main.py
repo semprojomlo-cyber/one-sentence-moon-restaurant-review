@@ -6,7 +6,7 @@ of dining on the Moon into /output/entry.txt.
 
 import os
 
-TEXT = "Two stars: my Moon soup arrived cold and floating, the famous cheese tasted like a rock, there was literally no atmosphere, yet the Earth view alone was worth the astronomical bill."
+TEXT = "One star for dinner — my soup floated away, the famous cheese was an actual rock, and there is literally no atmosphere — but five stars for the Earthrise view: book the window seat, skip the food, and expect an astronomical bill."
 
 
 def save_entry() -> None:
